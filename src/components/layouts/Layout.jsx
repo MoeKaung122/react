@@ -7,7 +7,7 @@ const RootLayout = () => {
   return (
     <div>
       <Header />
-      <div className="container mx-auto my-5">
+      <div className="container mx-auto my-5 max-w-7xl">
         <Outlet />
       </div>
       <Footer />

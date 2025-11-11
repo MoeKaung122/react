@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { toast } from "react-toastify";
 import { me, logout } from "@/api/services/auth";
 import paths from "@/utils/path";
+import { toast } from "sonner";
 
 const MyAccount = () => {
   const navigate = useNavigate();

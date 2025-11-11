@@ -2,7 +2,7 @@ import { logout } from "@/api/services/auth";
 import paths from "@/utils/path";
 import React from "react";
 import { NavLink, useNavigate } from "react-router-dom";
-import { toast } from "react-toastify";
+import { toast } from "sonner";
 
 const Header = () => {
   const navigate = useNavigate();
@@ -27,7 +27,7 @@ const Header = () => {
 
   return (
     <header className="bg-black">
-      <div className="flex justify-between items-center md:py-6 py-4 px-4 xl:px-0 text-white container mx-auto">
+      <div className="flex justify-between items-center md:py-6 py-4 px-4 xl:px-0 text-white container mx-auto max-w-7xl">
         <h1 className="md:text-lg text-base">React + Vite + Django</h1>
         <nav className="flex gap-4">
           <NavLink

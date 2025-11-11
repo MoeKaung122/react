@@ -39,7 +39,6 @@ const App = () => {
           </Route>
         </Route>
 
-        {/* 404 */}
         <Route path="*" element={<PageNotFound />} />
       </Routes>
     </Router>
