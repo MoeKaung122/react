@@ -14,7 +14,6 @@ import Register from "./pages/auth/Register";
 import PageNotFound from "./pages/error/PageNotFound";
 import GuestRoute from "./components/routes/GuestRoute";
 import ProtectedRoute from "./components/routes/ProtectRoute";
-import MyAccount from "./pages/MyAccount";
 
 const App = () => {
   return (
@@ -23,7 +22,6 @@ const App = () => {
         <Route element={<ProtectedRoute />}>
           <Route path={paths.home} element={<RootLayout />}>
             <Route index element={<Home />} />
-            <Route path={paths.account} element={<MyAccount />} />
             <Route path={paths.postCreate} element={<PostCreate />} />
             <Route path={paths.postList} element={<PostList />} />
             <Route path={`${paths.postUpdate}/:id`} element={<PostUpdate />} />
